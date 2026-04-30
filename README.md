@@ -23,10 +23,21 @@ It does **not** randomly change system settings. It checks your machine and prin
 
 ## Install
 
+Linux:
+
 ```bash
-python3 -m pip install .
+bash scripts/install.sh
 linux-gaming-boost
 ```
+
+Windows / PowerShell for editing or testing the package:
+
+```powershell
+.\scripts\install.ps1
+linux-gaming-boost
+```
+
+The scripts install this project from the current folder.
 
 ## Run without installing
 
