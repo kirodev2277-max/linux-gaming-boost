@@ -1,10 +1,16 @@
 # Linux Gaming Boost
 
+[![CI](https://img.shields.io/github/actions/workflow/status/kirodev2277-max/linux-gaming-boost/ci.yml?branch=devin%2Flinux-gaming-boost&style=for-the-badge&label=CI)](https://github.com/kirodev2277-max/linux-gaming-boost/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 [![Made with AI](https://img.shields.io/badge/Made%20with-AI-22c55e?style=for-the-badge)](https://github.com/kirodev2277-max/linux-gaming-boost)
+
+![Linux Gaming Boost terminal demo](docs/demo.svg)
 
 A safe Linux gaming setup checker for Steam, Proton, Vulkan, MangoHud, GameMode, GPU drivers, Wine, Protontricks, and controller support.
 
 It does **not** randomly change system settings. It checks your machine and prints clear install/fix tips.
+
+Live demo page: https://docs-pzdeqgml.devinapps.com
 
 ## Features
 
@@ -128,7 +134,9 @@ Before changing drivers, kernels, or launch options, read the output and use you
 ## Development
 
 ```bash
-python3 -m pip install -e ".[dev]"
+bash scripts/install.sh
 pytest
 python3 -m linux_gaming_boost --markdown
 ```
+
+Want to help? Read [CONTRIBUTING.md](CONTRIBUTING.md).

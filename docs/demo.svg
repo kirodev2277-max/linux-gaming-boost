@@ -1,0 +1,17 @@
+<svg width="980" height="520" viewBox="0 0 980 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="980" height="520" rx="28" fill="#07130d"/>
+  <rect x="24" y="24" width="932" height="472" rx="20" fill="#0b0f14" stroke="#22c55e" stroke-opacity=".35"/>
+  <circle cx="60" cy="56" r="8" fill="#ef4444"/>
+  <circle cx="88" cy="56" r="8" fill="#f59e0b"/>
+  <circle cx="116" cy="56" r="8" fill="#22c55e"/>
+  <text x="48" y="102" fill="#22c55e" font-family="monospace" font-size="24" font-weight="700">$ linux-gaming-boost</text>
+  <text x="48" y="148" fill="#e5ffe9" font-family="monospace" font-size="22">Linux Gaming Boost — Made with AI</text>
+  <text x="48" y="184" fill="#9ca3af" font-family="monospace" font-size="18">Safe checker for Steam, Proton, Vulkan, MangoHud, GameMode, and drivers.</text>
+  <text x="48" y="232" fill="#60a5fa" font-family="monospace" font-size="20">Detected distro family: arch</text>
+  <text x="48" y="278" fill="#facc15" font-family="monospace" font-size="20">[MISSING] Steam: missing</text>
+  <text x="48" y="312" fill="#22c55e" font-family="monospace" font-size="20">[OK] GPU card: AMD detected</text>
+  <text x="48" y="346" fill="#22c55e" font-family="monospace" font-size="20">[OK] Vulkan: vulkaninfo installed</text>
+  <text x="48" y="380" fill="#facc15" font-family="monospace" font-size="20">[MISSING] MangoHud: missing</text>
+  <text x="48" y="430" fill="#e5ffe9" font-family="monospace" font-size="20">Recommended launch options:</text>
+  <text x="48" y="464" fill="#22c55e" font-family="monospace" font-size="22" font-weight="700">gamemoderun mangohud %command%</text>
+</svg>
