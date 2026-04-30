@@ -15,6 +15,7 @@ def run(args: Sequence[str] | None = None) -> int:
   parser = argparse.ArgumentParser(description="Linux gaming setup checker and install guide.")
   parser.add_argument("--commands", action="store_true", help="Print distro-specific install commands")
   parser.add_argument("--markdown", action="store_true", help="Print report as markdown")
+  parser.add_argument("--strict", action="store_true", help="Exit 1 when checks are missing")
   parsed = parser.parse_args(args)
 
   family = distro_family()
@@ -51,7 +52,8 @@ def run(args: Sequence[str] | None = None) -> int:
   print("  gamemoderun mangohud %command%")
   print("  mangohud %command%")
   print("\nRun with --commands for install commands.")
-  return 1 if missing else 0
+  print(f"\nSummary: {len(checks) - missing} OK, {missing} missing.")
+  return 1 if parsed.strict and missing else 0
 
 
 def main() -> None:

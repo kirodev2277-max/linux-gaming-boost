@@ -15,6 +15,7 @@ It does **not** randomly change system settings. It checks your machine and prin
 - Checks MangoHud
 - Checks Vulkan tools
 - Checks NVIDIA/Mesa GPU clues
+- Detects AMD, NVIDIA, and Intel GPU cards when Linux exposes PCI/DRM info
 - Checks Protontricks
 - Checks Wine
 - Prints distro-specific install commands
@@ -53,6 +54,12 @@ Markdown report:
 linux-gaming-boost --markdown
 ```
 
+Fail CI if anything is missing:
+
+```bash
+linux-gaming-boost --strict
+```
+
 ## Recommended Steam launch options
 
 Use these in a game's Steam launch options:
@@ -73,12 +80,19 @@ mangohud %command%
 
 ```bash
 sudo pacman -S steam gamemode lib32-gamemode mangohud lib32-mangohud vulkan-tools steam-devices
+# AMD GPU:
+sudo pacman -S mesa vulkan-radeon lib32-mesa lib32-vulkan-radeon
+# NVIDIA GPU:
+sudo pacman -S nvidia nvidia-utils lib32-nvidia-utils
+# Intel GPU:
+sudo pacman -S mesa vulkan-intel lib32-mesa lib32-vulkan-intel
 ```
 
 ### Ubuntu / Debian
 
 ```bash
 sudo apt install steam gamemode mangohud vulkan-tools steam-devices
+sudo apt install mesa-vulkan-drivers mesa-utils
 ```
 
 ### Fedora
